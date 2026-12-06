@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">آریا</string>
+    <string name="app_subtitle">دستیار صوتی هوشمند فارسی</string>
+    <string name="wake_phrase_hint">بگویید «سلام آریا»</string>
+    <string name="wake_status_listening">گوش‌به‌زنگ برای «سلام آریا»…</string>
+    <string name="wake_status_paused">گوش‌به‌زنگ متوقف است</string>
+    <string name="wake_status_no_permission">برای شنیدن «سلام آریا» دسترسی میکروفون لازم است</string>
+    <string name="wake_status_unavailable">تشخیص گفتار در این دستگاه در دسترس نیست؛ می‌توانید تایپ کنید یا شبیه‌سازی کنید</string>
+    <string name="aria_greeting">بله، در خدمتم! چطور می‌تونم کمکتون کنم؟</string>
+    <string name="aria_listening_command">در حال گوش دادن به سوال شما…</string>
+    <string name="aria_thinking">آریا در حال فکر کردن…</string>
+    <string name="btn_enable_mic">فعال‌سازی میکروفون</string>
+    <string name="btn_start_wake">شروع گوش‌به‌زنگ</string>
+    <string name="btn_pause_wake">توقف گوش‌به‌زنگ</string>
+    <string name="btn_simulate_wake">تست «سلام آریا»</string>
+    <string name="btn_ask_mic">پرسش صوتی</string>
+    <string name="btn_send">ارسال</string>
+    <string name="btn_close">بستن</string>
+    <string name="btn_copy">کپی پاسخ</string>
+    <string name="copied_feedback">پاسخ کپی شد</string>
+    <string name="input_placeholder">سوال خود را بنویسید یا بگویید «سلام آریا»…</string>
+    <string name="quick_prompts_title">سوالات کلیدی پیشنهادی</string>
+    <string name="recent_history_title">گفتگوهای اخیر</string>
+    <string name="empty_history_hint">با گفتن «سلام آریا» یا انتخاب یکی از سوالات بالا شروع کنید.</string>
+    <string name="tts_on">خواندن صوتی روشن</string>
+    <string name="tts_off">خواندن صوتی خاموش</string>
+    <string name="clear_history">پاک کردن تاریخچه</string>
+    <string name="cd_aria_orb">گوی هوشمند آریا</string>
+    <string name="cd_mic_button">دکمه میکروفون</string>
+    <string name="cd_tts_toggle">تغییر وضعیت خواندن صوتی</string>
+    <string name="cd_close_popup">بستن پنجره آریا</string>
+    <string name="cd_send_question">ارسال پرسش</string>
+    <string name="cd_copy_answer">کپی متن پاسخ</string>
+</resources>

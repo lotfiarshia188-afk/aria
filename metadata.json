@@ -1,0 +1,6 @@
+{
+  "name": "آریا",
+  "description": "دستیار صوتی هوشمند فارسی با فعال‌سازی «سلام آریا» برای پاسخ به ساعت، تاریخ و پرسش‌های کلیدی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
